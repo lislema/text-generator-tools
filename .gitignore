@@ -1,0 +1,79 @@
+# =========================
+# Go build artifacts
+# =========================
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go build directories
+bin/
+dist/
+build/
+
+# Go coverage files
+*.cover
+coverage.out
+coverage.html
+
+# Go workspace files
+go.work
+go.work.sum
+
+# =========================
+# Go module cache
+# =========================
+pkg/
+vendor/
+
+# =========================
+# macOS system files
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# macOS folders
+.Trashes
+.Spotlight-V100
+.fseventsd
+
+# =========================
+# Editor / IDE
+# =========================
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Vim
+*.swp
+*.swo
+
+# Emacs
+*~
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+*.tmp
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
